@@ -1,0 +1,6 @@
+ /*
+ public class EnemyStateBase:State
+ {
+        
+ }
+ */
